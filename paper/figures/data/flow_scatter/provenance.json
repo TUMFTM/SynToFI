@@ -1,0 +1,58 @@
+{
+ "variant": "syntofi",
+ "cities": [
+  "augsburg_2017_core",
+  "bordeaux_2016_core",
+  "bremen_2016_core",
+  "graz_2016_core",
+  "hamburg_2016_core",
+  "london_2015_core",
+  "losangeles_2017_core",
+  "luzern_2015_core",
+  "madrid_2017_core",
+  "manchester_2017_core",
+  "marseille_2017_core",
+  "melbourne_2018_core",
+  "paris_2016_core",
+  "rotterdam_2017_core",
+  "santander_2016_core",
+  "speyer_2016_core",
+  "strasbourg_2017_core",
+  "stuttgart_2016_core",
+  "torino_2016_core",
+  "zurich_2015_core"
+ ],
+ "utd19": {
+  "r2": 0.7431706112947043,
+  "mae": 122.59952565267129,
+  "nmae": 0.27597438587605105,
+  "n": 2121486,
+  "high_under": 0.9312046068488055
+ },
+ "city_r2": {
+  "augsburg_2017_core": 0.7045586380257938,
+  "bordeaux_2016_core": 0.8281985198281498,
+  "bremen_2016_core": 0.36229812688007,
+  "graz_2016_core": 0.771679931120644,
+  "hamburg_2016_core": 0.6447486190527518,
+  "london_2015_core": 0.6964152129544756,
+  "losangeles_2017_core": 0.6935228462596437,
+  "luzern_2015_core": 0.8184590117257466,
+  "madrid_2017_core": 0.7836093816456191,
+  "manchester_2017_core": 0.7605947168819098,
+  "marseille_2017_core": 0.47636883508089767,
+  "melbourne_2018_core": 0.7795337746132998,
+  "paris_2016_core": 0.6421366186029084,
+  "rotterdam_2017_core": 0.6745684960573523,
+  "santander_2016_core": 0.7659264469076122,
+  "speyer_2016_core": 0.8348281150498302,
+  "strasbourg_2017_core": 0.6522787114351893,
+  "stuttgart_2016_core": 0.5616192825414648,
+  "torino_2016_core": 0.7596062947069576,
+  "zurich_2015_core": 0.7079106409979897
+ },
+ "outside_share": 0.0005566852668364985,
+ "provenance": {
+  "command": "python -m syntofi.eval.flow_scatter"
+ }
+}

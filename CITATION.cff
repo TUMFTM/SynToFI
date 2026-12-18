@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper. The code is under the Apache License 2.0, except scripts/largest/kits/: it modifies files of KITS and stays under KITS's S-Lab License 1.0 (scripts/largest/kits/LICENSE), which permits non-commercial use only."
+title: "SynToFI: Pretraining graph neural networks on synthetic flows for traffic flow estimation at unmonitored urban roads"
+authors:
+  - family-names: Mutter
+    given-names: Joshua Alban
+    orcid: "https://orcid.org/0009-0002-0566-7181"
+  - family-names: Zacher
+    given-names: Till
+  - family-names: Cubides-Herrera
+    given-names: Cristian Sebastián
+  - family-names: Lienkamp
+    given-names: Markus
+license: Apache-2.0
+repository-code: "https://github.com/TUMFTM/SynToFI"
+type: software
+version: 1.0.0
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24789793
+    description: "Data archive: road graphs, synthetic flows and pretrained priors"
+keywords:
+  - traffic flow estimation
+  - graph neural networks
+  - pretraining
+  - synthetic data
+  - OpenStreetMap

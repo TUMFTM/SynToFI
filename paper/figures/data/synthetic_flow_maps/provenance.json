@@ -1,0 +1,147 @@
+{
+  "command": "python -m syntofi.eval.synthetic_flow_maps",
+  "generator_sha256": "b080a9da01ec1f180974dc05e055164ad24ce11da008c7650519a8de03416efb",
+  "bank_shape": {
+    "cities": 100,
+    "episodes": 25,
+    "draws": 10,
+    "Hres": "8",
+    "RateLo": "300",
+    "RateHi": "3000",
+    "TauLo": "5",
+    "TauHi": "90",
+    "PaSigmaLo": "0.5",
+    "PaSigmaHi": "2",
+    "Flip": "0.5",
+    "GatewayLo": "0.05",
+    "GatewayHi": "0.35",
+    "GatewayJitter": "0.5",
+    "TtSigmaLo": "0.2",
+    "TtSigmaHi": "0.8",
+    "Doors": "16",
+    "MinTrip": "500"
+  },
+  "seeds": {
+    "paris_20km": 42,
+    "new_york_20km": 42,
+    "tokyo_20km": 42,
+    "strasbourg_20km": 42
+  },
+  "episodes": {
+    "gallery": [
+      0,
+      1
+    ],
+    "process": [
+      10,
+      17
+    ],
+    "overview": [
+      0,
+      1,
+      2
+    ]
+  },
+  "log10_correlation": {
+    "pair_flow": 0.7580739461405005,
+    "median_pair_flow": 0.85333844052218,
+    "pair_P": -0.16679100355202586,
+    "pair_A": -0.1614260574533586,
+    "scope": "process crop; flows floored at 1e-4 of crop max, P/A over cells reaching into the crop",
+    "gallery": {
+      "paris_20km": {
+        "flow": 0.8318960321331023,
+        "P": 0.11804491597605214,
+        "A": -0.02353355249734131,
+        "median_pair_flow": 0.8506551135081992
+      },
+      "new_york_20km": {
+        "flow": 0.731479929477693,
+        "P": 0.3773254414780256,
+        "A": 0.4113302339349333,
+        "median_pair_flow": 0.7864275132919969
+      },
+      "tokyo_20km": {
+        "flow": 0.7382296247848333,
+        "P": 0.07904342438884406,
+        "A": -0.011490099515717937,
+        "median_pair_flow": 0.7687340464380044
+      }
+    },
+    "gallery_scope": "gallery crop, shown episodes; median over all training-scenario pairs"
+  },
+  "crop_km": {
+    "process": 5,
+    "gallery": 10
+  },
+  "crop_centres": {
+    "paris_20km": [
+      48.861267,
+      2.323456
+    ],
+    "new_york_20km": [
+      40.7128,
+      -74.006
+    ],
+    "tokyo_20km": [
+      35.6762,
+      139.6503
+    ],
+    "strasbourg_20km": [
+      48.591955,
+      7.752809
+    ]
+  },
+  "demand_scale": {
+    "log10_decades": [
+      -3,
+      1
+    ],
+    "unit": "% of city total per zone"
+  },
+  "flow_scale": [
+    0.001,
+    1
+  ],
+  "normalization": "segment flow / maximum segment flow in the displayed crop, per episode",
+  "selection": "process: the two training scenarios with the lowest correlation of log10 crop flow; gallery: first two episodes; overview: first three episodes of the fine-tuning example city; cities chosen for contrasting road layouts, not performance",
+  "input_sha256": {
+    "data/cities/bank/new_york_20km/edge_geometry.parquet": "f9726aa43f7b2f1dcedbc6ebb824721d2d220d87666250a2cbdae581f6eb5737",
+    "data/cities/bank/new_york_20km/graph_edges.csv": "168eddadc5c479892caecc0a91a1aed823bab6298b9eea19ba605ef2a3f617ae",
+    "data/cities/bank/new_york_20km/graph_nodes.csv": "2a200081a5c4fa01fe2f4457924da616c8f890bfe435e2fd6cc828fd157dd018",
+    "data/cities/bank/new_york_20km/qc.json": "8c73c4c44cff2d0b33ce3860ca88dd6ffb2e9c8fd11bfecb65a2aeaca5f3b90e",
+    "data/cities/bank/paris_20km/edge_geometry.parquet": "59ef0d40dfebfedce88f9f422d17176e978176dca7211120514257d4710a26fa",
+    "data/cities/bank/paris_20km/graph_edges.csv": "2cf651831fd94c17f541ab2d5444197201c2c098d992fb7da286241d27666994",
+    "data/cities/bank/paris_20km/graph_nodes.csv": "fdc45db691f0af330a32faaaeb5e1b410df2c0178026b2bdcdacfa05430091e6",
+    "data/cities/bank/paris_20km/qc.json": "29664f0a6aea3736d9753e23bc28e44f5f5b23aa2b8d00d66dac1945050cbf23",
+    "data/cities/bank/strasbourg_20km/edge_geometry.parquet": "75ad8942fb34e585d059cc6be52bf4e611ece4dc95654dce82dc71228f5581df",
+    "data/cities/bank/strasbourg_20km/graph_edges.csv": "8979b73531429a6751719fe987bc01e659cf6806f4917c5ec8a40fe892d0e20a",
+    "data/cities/bank/strasbourg_20km/graph_nodes.csv": "1e4af56158f54cce175b5354d2fc3f6b64a22341be350cbdef75b5906abbd141",
+    "data/cities/bank/strasbourg_20km/qc.json": "f8727e24bd5e2108e1083efefeb189435bacf0652a1e08b9de38a4d6b83ea9aa",
+    "data/cities/bank/tokyo_20km/edge_geometry.parquet": "96b8096b7c7ab3e1dea4b34e5558e079e69256c7f263338ad1f6331402f761d2",
+    "data/cities/bank/tokyo_20km/graph_edges.csv": "436b8b7c77fcef98fbc1d115eb3975fa0f82b4ddbed19cd91961e0c2ea0e5ed3",
+    "data/cities/bank/tokyo_20km/graph_nodes.csv": "8a7a5b2e2d65ec3be2088b48ac2b5503e38f5c86945a8d45582e5a5bd6f59ab7",
+    "data/cities/bank/tokyo_20km/qc.json": "bd1e1964c480e5e72d391e475f66e9a91262e5da2b4a2c5c4f5aeda65c5b5622",
+    "data/sim/bank/new_york_20km_spt/bank_config.json": "cae6e99c66f458399609ca1bf1ae8a44c380bca1c12660a16e3ca45100e5ee12",
+    "data/sim/bank/new_york_20km_spt/episodes.parquet": "3d59036cf805e1e1d76902a10fa57f5982cd1ac57f662b63b950eeef8db27a99",
+    "data/sim/bank/new_york_20km_spt/flows.parquet": "6f2e069f907ccc119f476f70f01e7e33af98222d5d498201554fcd1a36a3b1d7",
+    "data/sim/bank/new_york_20km_spt/pa.parquet": "48351a18a218448ecac16832a2445016e6f718a8a7e587d6d08d40ec5b02a9aa",
+    "data/sim/bank/new_york_20km_spt/zone_map.parquet": "fa7b8d7cd56de5ecc72ae0d56ded0295a10c2b4f8278a63debf738a4fd12cb21",
+    "data/sim/bank/paris_20km_spt/bank_config.json": "ac868e32a4ae39a4bfc505aa44c6829aba673aa67111eabb351282908aab56d4",
+    "data/sim/bank/paris_20km_spt/episodes.parquet": "70d4805941731b428c4408c213ec0f110369b91eabaa4c76f19ca5816fe25849",
+    "data/sim/bank/paris_20km_spt/flows.parquet": "09f07671ade9dc23e275192827cadf1a77aec4860f69655bc5791f06b7eb656b",
+    "data/sim/bank/paris_20km_spt/pa.parquet": "540ba1c44861b4a450e26ba28aaa70b98a287425f47517801e483e0fe4d80a55",
+    "data/sim/bank/paris_20km_spt/zone_map.parquet": "445a9f8d9bcfe207a7000bf28deee03e958368398b092190e6f810c522da895f",
+    "data/sim/bank/strasbourg_20km_spt/bank_config.json": "d5cd6c10e3f78d08c7ad4458148e771d06b8f8d1b67d96c7b0677fac88d289b6",
+    "data/sim/bank/strasbourg_20km_spt/episodes.parquet": "c0aef3c5eab2402cf7ab585eaed5725957ca92a2e65890513591af62f9ff43a1",
+    "data/sim/bank/strasbourg_20km_spt/flows.parquet": "9fd5d27a073241c471a0503f63958f493af205ddd449461e6d22ed93e88ba318",
+    "data/sim/bank/strasbourg_20km_spt/pa.parquet": "7574e4d6b740b98358144a025cdb0bc1d323c16bb73b2654be04a3c88b582286",
+    "data/sim/bank/strasbourg_20km_spt/zone_map.parquet": "7c9d105d20366f2f06936d474066228be80d1ff76492e30fad22116e71f8882e",
+    "data/sim/bank/tokyo_20km_spt/bank_config.json": "72e73a984576b020088f44b9d9a8cc09229758202308e4cf0ab23eda1868decd",
+    "data/sim/bank/tokyo_20km_spt/episodes.parquet": "3fb2f123a04c7b153ddf2212a8d07a7ab5c898081c42f70322d77969c891a5c7",
+    "data/sim/bank/tokyo_20km_spt/flows.parquet": "a976312009ebc70cdeb54373e3c4bf425703f67d664ad06cdd5ac486581e426c",
+    "data/sim/bank/tokyo_20km_spt/pa.parquet": "64fc40aec1096bf83e19517deb32790e0a41d992256ecd7688ded4e0e88537c9",
+    "data/sim/bank/tokyo_20km_spt/zone_map.parquet": "e7811825c120117401dcf4049ce0bfea8ae5c8a9444cb1ae0989f2c7d378dec1",
+    "configs/rosters.json": "ae4a39f42fb5918c889d397cb7da5a5dbfe07f5f28bc3736e1f8a17c1b0d6d00"
+  }
+}

@@ -1,0 +1,21 @@
+# Python 3.12. Install PyTorch first, for your CUDA version (see README), then: pip install -r requirements.txt
+# Versions are those of the paper's runs.
+torch==2.11.0
+torch-geometric==2.8.0
+numpy==2.1.3
+pandas==2.2.3
+pyarrow==24.0.0
+tables==3.11.1          # LargeST HDF5 file
+scipy==1.17.1
+scikit-learn==1.9.0
+joblib==1.5.3           # IGNNK
+xgboost==3.3.0
+networkx==3.6.1
+osmnx==2.1.0
+geopandas==1.1.3
+shapely==2.1.2
+pyproj==3.7.0
+h3==4.5.0
+duckdb==1.5.4
+matplotlib==3.10.9
+pytest==9.0.3

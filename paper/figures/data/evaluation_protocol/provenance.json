@@ -1,0 +1,22 @@
+{
+  "command": "python -m syntofi.eval.evaluation_protocol_figure",
+  "generator_sha256": "98263d1d83a805ad82726e0bfe9c9566ac730ed4999d32023ad34376db68e650",
+  "city": "rotterdam_2017_core",
+  "fold_sizes": [
+    13,
+    12,
+    12,
+    12,
+    12
+  ],
+  "map_width_km": 8.99958376828273,
+  "sensor_position": "midpoint vertex of the matched segment geometry",
+  "input_sha256": {
+    "data/splits/rotterdam_2017_core/rotterdam_2017_core_cv5_split_p1.json": "48e3f6d50058e142a0645e4425011872f8e21aa7733e0e479db4cfac025b502f",
+    "checksums/splits_p1.json": "05b461f1f8cf5951e3454d20a780596f98f99dd59594715ee385c640fb6ca8c7",
+    "data/cities/core/rotterdam_2017_core/graph_nodes.csv": "5e4af8b264570c83ce3c7ac444cdd2d86a88467750bc41e0de0ceaa1eeca8332",
+    "data/cities/core/rotterdam_2017_core/edge_geometry.parquet": "418ab87a6a13b7a46463f1d75e849cecdfedd37ae61eccf1c753fa55c6dad0cb",
+    "data/cities/bank/rotterdam_20km/graph_nodes.csv": "66b5b2518f6eb3a93eee3bfd3f479b8ee6f828ebc03d84d8c8907735403eb562",
+    "data/cities/bank/rotterdam_20km/edge_geometry.parquet": "05305f884b833eb8fab83d0c219343a2c59c0d1af68fc6a35904131aa96f1870"
+  }
+}

@@ -1,0 +1,26 @@
+{
+ "final": true,
+ "largest_final": true,
+ "dropped_partial_arms": {},
+ "inputs": {
+  "data/reports/paper_p1_sums.parquet": "4459460911f29bd3c55a58460028e3b3732901bc07281b7531a14cd3a4b90dba",
+  "data/reports/paper_b1_sums.parquet": "7ed8e2b0bde77583f557a53b945b0350c349e95c045e29628bced6b75e819b63",
+  "data/reports/paper_p1_substudy_sums.parquet": "e889246e7cb43a6140b74f4826459c38660b50b2ded7bc987132289401d02739",
+  "data/reports/paper_p1_report.json": "d1ecc2a2806e1e4205723cc60e604789e1651646f8d55e97f13471827c2fbebc",
+  "data/runs/conservation_report.json": "b4bec685a2eeac3783be9277b24b93d81cfefb3239c5fa0211a50bebf4af89f4",
+  "paper/figures/data/cities/provenance.json": "b498b4875bf6c2706bab26b5be92483183ba242f4d2f0ef33b260acc94242f4f",
+  "data/reports/paper_p1_analysis.json": "ce80385124bdc9f79e7d8c9c34cbd2a89d4cc5adcc11a56d5a0d2d6d0ec1d84a",
+  "data/reports/paper_p1_analysis_breakdown.parquet": "d113bac53a43dc3c26a4244bdb38271427c681b7d326f9e04bcf20ed5dedf4bd",
+  "data/reports/paper_p1_analysis_sensors.parquet": "83ecd03271a246ee0d411882987172d11f154e6ffa22b4cac347d3764409b248",
+  "data/reports/paper_p1_hops_report.json": "bd43b0984f8dee5201966b3bee3160fa55e0c7b62115545cad0f87f041844dea",
+  "data/reports/largest_matrix.json": "93459fe6a92277476cc90e492eee4d60b61d485e5f8d871f96a7ab98f7e6f164",
+  "data/runs/largest_sd/largest_sd_report.json": "6bf03697c3072979be871fe8dfb27a031d8e40a69cb7ec54071dfe57d5c8848b",
+  "data/runs/largest_gba/largest_gba_report.json": "e8641e0a5fa7adc942f34b37f3cc323ea57147c7a33547b90f1c99a4dd6f4258"
+ },
+ "ladder_provenance": {
+  "command": "python -m syntofi.eval.paper_report"
+ },
+ "analysis_provenance": {
+  "command": "python -m syntofi.eval.analysis_report"
+ }
+}

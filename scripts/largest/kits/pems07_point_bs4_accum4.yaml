@@ -1,0 +1,19 @@
+dataset_name: 'pems07_point'
+window: 24
+
+adj_threshold: 0.1
+
+detrend: False
+scale: True
+scaling_axis: 'global'  # ['channels', 'global']
+scaled_target: True
+
+epochs: 300
+samples_per_epoch: 5120  # 1,280 microbatches of 4; accumulation over 4 gives 320 optimizer updates
+batch_size: 4
+aggregate_by: ['mean']
+
+model_name: 'kits'
+pred_loss_weight: 1
+
+d_hidden: 64

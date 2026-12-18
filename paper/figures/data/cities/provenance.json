@@ -1,0 +1,431 @@
+{
+  "command": "python -m syntofi.eval.cities_table",
+  "generator_sha256": "396694effea933cb27e2b8342da0ccdc7e81a887011ee0d756734b06dc16e3db",
+  "rows": [
+    {
+      "city": "augsburg_2017_core",
+      "detectors": 165,
+      "segments": 8307,
+      "usable_days": 15,
+      "days": {
+        "train": "10",
+        "val": "2",
+        "test": "3"
+      },
+      "slot_min": 15,
+      "first_date": "6 May 2017",
+      "last_date": "25 May 2017"
+    },
+    {
+      "city": "bordeaux_2016_core",
+      "detectors": 180,
+      "segments": 39839,
+      "usable_days": 7,
+      "days": {
+        "train": "5",
+        "val": "1",
+        "test": "1"
+      },
+      "slot_min": 15,
+      "first_date": "21 November 2016",
+      "last_date": "27 November 2016"
+    },
+    {
+      "city": "bremen_2016_core",
+      "detectors": 117,
+      "segments": 14365,
+      "usable_days": 13,
+      "days": {
+        "train": "9",
+        "val": "1",
+        "test": "3"
+      },
+      "slot_min": 15,
+      "first_date": "19 September 2016",
+      "last_date": "2 October 2016"
+    },
+    {
+      "city": "graz_2016_core",
+      "detectors": 59,
+      "segments": 3672,
+      "usable_days": 10,
+      "days": {
+        "train": "7",
+        "val": "1",
+        "test": "2"
+      },
+      "slot_min": 15,
+      "first_date": "4 April 2016",
+      "last_date": "23 September 2016"
+    },
+    {
+      "city": "hamburg_2016_core",
+      "detectors": 99,
+      "segments": 4656,
+      "usable_days": 101,
+      "days": {
+        "train": "71",
+        "val": "10",
+        "test": "20"
+      },
+      "slot_min": 15,
+      "first_date": "27 August 2016",
+      "last_date": "9 December 2016"
+    },
+    {
+      "city": "london_2015_core",
+      "detectors": 1513,
+      "segments": 68936,
+      "usable_days": 21,
+      "days": {
+        "train": "15",
+        "val": "2",
+        "test": "4"
+      },
+      "slot_min": 15,
+      "first_date": "15 May 2015",
+      "last_date": "22 May 2016"
+    },
+    {
+      "city": "losangeles_2017_core",
+      "detectors": 778,
+      "segments": 11715,
+      "usable_days": 6,
+      "days": {
+        "train": "4",
+        "val": "1",
+        "test": "1"
+      },
+      "slot_min": 15,
+      "first_date": "2 October 2017",
+      "last_date": "10 October 2017"
+    },
+    {
+      "city": "luzern_2015_core",
+      "detectors": 56,
+      "segments": 1920,
+      "usable_days": 363,
+      "days": {
+        "train": "254",
+        "val": "36",
+        "test": "73"
+      },
+      "slot_min": 15,
+      "first_date": "1 January 2015",
+      "last_date": "1 January 2016"
+    },
+    {
+      "city": "madrid_2017_core",
+      "detectors": 542,
+      "segments": 18346,
+      "usable_days": 20,
+      "days": {
+        "train": "14",
+        "val": "2",
+        "test": "4"
+      },
+      "slot_min": 15,
+      "first_date": "29 August 2016",
+      "last_date": "11 November 2017"
+    },
+    {
+      "city": "manchester_2017_core",
+      "detectors": 66,
+      "segments": 7287,
+      "usable_days": 21,
+      "days": {
+        "train": "15",
+        "val": "2",
+        "test": "4"
+      },
+      "slot_min": 15,
+      "first_date": "9 September 2017",
+      "last_date": "17 November 2017"
+    },
+    {
+      "city": "marseille_2017_core",
+      "detectors": 94,
+      "segments": 15776,
+      "usable_days": 30,
+      "days": {
+        "train": "21",
+        "val": "3",
+        "test": "6"
+      },
+      "slot_min": 15,
+      "first_date": "1 June 2017",
+      "last_date": "30 June 2017"
+    },
+    {
+      "city": "melbourne_2018_core",
+      "detectors": 224,
+      "segments": 43294,
+      "usable_days": 13,
+      "days": {
+        "train": "9",
+        "val": "1",
+        "test": "3"
+      },
+      "slot_min": 15,
+      "first_date": "12 February 2018",
+      "last_date": "26 February 2018"
+    },
+    {
+      "city": "paris_2016_core",
+      "detectors": 68,
+      "segments": 5547,
+      "usable_days": 336,
+      "days": {
+        "train": "235",
+        "val": "34",
+        "test": "67"
+      },
+      "slot_min": 60,
+      "first_date": "1 January 2016",
+      "last_date": "1 December 2016"
+    },
+    {
+      "city": "rotterdam_2017_core",
+      "detectors": 61,
+      "segments": 20533,
+      "usable_days": 6,
+      "days": {
+        "train": "4",
+        "val": "1",
+        "test": "1"
+      },
+      "slot_min": 15,
+      "first_date": "21 September 2017",
+      "last_date": "2 November 2017"
+    },
+    {
+      "city": "santander_2016_core",
+      "detectors": 148,
+      "segments": 5994,
+      "usable_days": 11,
+      "days": {
+        "train": "8",
+        "val": "1",
+        "test": "2"
+      },
+      "slot_min": 15,
+      "first_date": "17 June 2016",
+      "last_date": "2 December 2016"
+    },
+    {
+      "city": "speyer_2016_core",
+      "detectors": 52,
+      "segments": 2576,
+      "usable_days": 13,
+      "days": {
+        "train": "9",
+        "val": "1",
+        "test": "3"
+      },
+      "slot_min": 15,
+      "first_date": "19 September 2016",
+      "last_date": "2 October 2016"
+    },
+    {
+      "city": "strasbourg_2017_core",
+      "detectors": 91,
+      "segments": 9110,
+      "usable_days": 25,
+      "days": {
+        "train": "18",
+        "val": "2",
+        "test": "5"
+      },
+      "slot_min": 15,
+      "first_date": "10 May 2017",
+      "last_date": "11 November 2017"
+    },
+    {
+      "city": "stuttgart_2016_core",
+      "detectors": 54,
+      "segments": 14201,
+      "usable_days": 8,
+      "days": {
+        "train": "5",
+        "val": "1",
+        "test": "2"
+      },
+      "slot_min": 15,
+      "first_date": "21 March 2016",
+      "last_date": "22 July 2016"
+    },
+    {
+      "city": "torino_2016_core",
+      "detectors": 190,
+      "segments": 24001,
+      "usable_days": 21,
+      "days": {
+        "train": "15",
+        "val": "2",
+        "test": "4"
+      },
+      "slot_min": 15,
+      "first_date": "26 September 2016",
+      "last_date": "16 October 2016"
+    },
+    {
+      "city": "zurich_2015_core",
+      "detectors": 419,
+      "segments": 11634,
+      "usable_days": 7,
+      "days": {
+        "train": "5",
+        "val": "1",
+        "test": "1"
+      },
+      "slot_min": 15,
+      "first_date": "26 October 2015",
+      "last_date": "1 November 2015"
+    },
+    {
+      "city": "san_diego_2019_pems",
+      "detectors": 541,
+      "segments": 223826,
+      "stations": 716,
+      "widened": 47,
+      "direction_fallback": 1,
+      "usable_days": 30,
+      "days": {
+        "train": "21.5",
+        "val": "2.4",
+        "test": "6.1"
+      },
+      "slot_min": 5
+    },
+    {
+      "city": "bay_area_2019_pems",
+      "detectors": 399,
+      "segments": 139839,
+      "stations": 719,
+      "widened": 54,
+      "direction_fallback": 6,
+      "usable_days": 30,
+      "days": {
+        "train": "21.5",
+        "val": "2.4",
+        "test": "6.1"
+      },
+      "slot_min": 5
+    }
+  ],
+  "macros": {
+    "citiesDetectorsTotal": "4\\,976",
+    "citiesSegmentsTotal": "331\\,709",
+    "citiesCoverageMedian": "1.4",
+    "citiesCoverageMin": "0.30",
+    "citiesCoverageMinCity": "Rotterdam",
+    "citiesCoverageMax": "6.6",
+    "citiesCoverageMaxCity": "Los Angeles",
+    "citiesDaysMin": "6",
+    "citiesDaysMax": "363",
+    "citiesDaysMedian": "14",
+    "citiesDetectorsMedian": "108",
+    "citiesSdDetectors": "541",
+    "citiesSdSegments": "223\\,826",
+    "citiesSdWidened": "47",
+    "citiesSdDirectionFallback": "1",
+    "citiesGbaDetectors": "399",
+    "citiesGbaSegments": "139\\,839",
+    "citiesGbaWidened": "54",
+    "citiesGbaDirectionFallback": "6"
+  },
+  "input_sha256": {
+    "checksums/splits_p1.json": "05b461f1f8cf5951e3454d20a780596f98f99dd59594715ee385c640fb6ca8c7",
+    "configs/paper_roster.json": "0e2cbc6ad2e5ede69c15b9120e661395d301ed59559936fd824bb9e04e03f0a6",
+    "data/cities/core/augsburg_2017_core/graph_nodes.csv": "7cc93b6214a7ae0582d321977442be04c031929e41f6edb272e7d6ff29657f2d",
+    "data/cities/core/augsburg_2017_core/model_dataset.parquet": "7867240e521e2bf5d85e8eb2b38d3d2aa6ab779072d4354f05f07b915c8e04e8",
+    "data/cities/core/bordeaux_2016_core/graph_nodes.csv": "f866bf5c3c5893aea8cae311aad532e637877834c16eb944c8386a048cf435f7",
+    "data/cities/core/bordeaux_2016_core/model_dataset.parquet": "d26b49bd7f517584446ae5862e1def34a387b56ecf3a6e8aac2a161b91f89359",
+    "data/cities/core/bremen_2016_core/graph_nodes.csv": "c03ec6a5fbd3173b84aa1c054a30aa74f19dc9656021efcdc67524443165ccfc",
+    "data/cities/core/bremen_2016_core/model_dataset.parquet": "01ddf8f5bbd8558ca3d2e9bbf7713d7dfe1ccf7f365ea4dd9b9a48f58b61cb02",
+    "data/cities/core/graz_2016_core/graph_nodes.csv": "511dcc9f86e1f33ef4dd075e457a277768adaeacd03976e987c875d2b4a11a0f",
+    "data/cities/core/graz_2016_core/model_dataset.parquet": "9f0f6fc86bdad6c83a068ec49d8061c91e726c746a7426b5647b1136ef245e51",
+    "data/cities/core/hamburg_2016_core/graph_nodes.csv": "adc9ba6a0de0342a70a2ae81a5b3013909f1f539740dd72f7be623e3fdbc7ef0",
+    "data/cities/core/hamburg_2016_core/model_dataset.parquet": "9996d0274a08d95dfc7b1e1ee4cb6cd72961106dccdcccaa9f21d55a29f42303",
+    "data/cities/core/london_2015_core/graph_nodes.csv": "3b26a973a7c1571045ce528a56a578ad9a49265c4944ea56dad79f53f9cda12c",
+    "data/cities/core/london_2015_core/model_dataset.parquet": "1a11be439fa5419a191c46a3a2aec89f4df5c046c28d3a38d438b7fa62fd23b2",
+    "data/cities/core/losangeles_2017_core/graph_nodes.csv": "08a7fb5e5854d2af9835fa887d2b5a6a6d560379567504923e38eda89343793c",
+    "data/cities/core/losangeles_2017_core/model_dataset.parquet": "181a880d7390b086b0c6c1bcf168c02e641ea86e2cbca80bd9010365d41d67f5",
+    "data/cities/core/luzern_2015_core/graph_nodes.csv": "cdeba4635c876b4bb97172093b03cf9ae4879c27e7134b48049728b6c1eb4703",
+    "data/cities/core/luzern_2015_core/model_dataset.parquet": "abec6b12b2a48654f3537f268c308589cbe0c6df8cea26e6fb436a2a878d6b17",
+    "data/cities/core/madrid_2017_core/graph_nodes.csv": "f0a3e250a7259f7418e5ae570824d01264792209f30b27cc3fe2c07e9cff2dc2",
+    "data/cities/core/madrid_2017_core/model_dataset.parquet": "a66efbb34eb5d7f452b2b29b5e6916c25458fd15e268233cf4ac08f7f7b60fd6",
+    "data/cities/core/manchester_2017_core/graph_nodes.csv": "4bfc2df04c877d6487f55b1aeebc04f1fa96b8c5f763a0942718541d2d9bbb5a",
+    "data/cities/core/manchester_2017_core/model_dataset.parquet": "c49fe7c9ba655a6a9a5cebdb2de68efa461df2678829bb7685ba9d8e1b4839fa",
+    "data/cities/core/marseille_2017_core/graph_nodes.csv": "a8524232ccd225ebe3817b160a51633c0b1cbd2d69fa680dc1bfcee04bd5ef2e",
+    "data/cities/core/marseille_2017_core/model_dataset.parquet": "78c9ffd3a7365238c06a04d66f0b1bc822a179463675f35da0001cdfcf25256d",
+    "data/cities/core/melbourne_2018_core/graph_nodes.csv": "600e7c23b3ab141b0517651f41cd7168d7708b6deaf9e19ab1a88312b5e246e3",
+    "data/cities/core/melbourne_2018_core/model_dataset.parquet": "751ce00ec536ec06c843483863f6a678f6a82bc50c520d833a8a69f016556fa7",
+    "data/cities/core/paris_2016_core/graph_nodes.csv": "e3edeb7576376c9821c2b43997be6b25bfd3eb7675a1a38cabdf35169ef5e9e9",
+    "data/cities/core/paris_2016_core/model_dataset.parquet": "1b359703c926e91cff7929fa08bac07361a812f58af8dd8a53f6503f92bd51a4",
+    "data/cities/core/rotterdam_2017_core/graph_nodes.csv": "5e4af8b264570c83ce3c7ac444cdd2d86a88467750bc41e0de0ceaa1eeca8332",
+    "data/cities/core/rotterdam_2017_core/model_dataset.parquet": "d4365f655b0a6dc69374916506042db84fb8418b91f0b6c08c8fc8a24a5d9605",
+    "data/cities/core/santander_2016_core/graph_nodes.csv": "341f49be694f05d8d6403b7610c0fc2d45c01198711441c128e8306777c0bffa",
+    "data/cities/core/santander_2016_core/model_dataset.parquet": "d89eae844b7cf123ea8c56a7373373883632fb0eb4e3204e5baddd309fb20ad6",
+    "data/cities/core/speyer_2016_core/graph_nodes.csv": "16742512ff3ea91ccb083e68733b7053ae41266d035fae4c06b304b3bfa3da73",
+    "data/cities/core/speyer_2016_core/model_dataset.parquet": "72fa7d83b715ab9271373801c221eb6a6135faad307788d7a7b965bcb5b97991",
+    "data/cities/core/strasbourg_2017_core/graph_nodes.csv": "515aaa75685a1ce2988b12644cdec117ae8708523ca3eb31e0690b49b56bd478",
+    "data/cities/core/strasbourg_2017_core/model_dataset.parquet": "168c418c159ff883b90d145ea789fd4f718e461c863f8f91c8b12e6e4db69323",
+    "data/cities/core/stuttgart_2016_core/graph_nodes.csv": "13ed5fb4ae1542a57762ece61950507c16436e4b67119f47bfbb28880878763e",
+    "data/cities/core/stuttgart_2016_core/model_dataset.parquet": "9ce2c96e977b3c4ae5ca6d44136ff951c1c9d09dcf864bf23fae42737b02e49c",
+    "data/cities/core/torino_2016_core/graph_nodes.csv": "8c52a785122cced073832dc85f69026ae1a8bce4f5c962d37315446122cc7cfe",
+    "data/cities/core/torino_2016_core/model_dataset.parquet": "52ba62cf033a9943a4a87d79a715f8b216d802ce476ab7b94aa86c8f9e1daec1",
+    "data/cities/core/zurich_2015_core/graph_nodes.csv": "fa44b7c029aa90b9a4259115fda04ecc605cb15a9ba6a9fba329c23f6422425b",
+    "data/cities/core/zurich_2015_core/model_dataset.parquet": "75beb7c3f762963db01fc5817abf248157207d86095a67bc75dd579d5cd8f0fa",
+    "data/cities/pems/bay_area_2019_pems/graph_nodes.csv": "6fe49285d9dc9863c3f344517b7d5b802a4566eee1264515cb8b677c4513f1ae",
+    "data/cities/pems/bay_area_2019_pems/model_dataset.parquet": "37d9a743584443632e818b1581d410c2fe2fc4455e67070b47d6077dfd4d4d5d",
+    "data/cities/pems/bay_area_2019_pems/qc_pems.json": "dcb5425b1ea9e217a98c091638e8c28df0dbf81d6986a62aa34d2e5038a20cc6",
+    "data/cities/pems/san_diego_2019_pems/graph_nodes.csv": "6e5eb57d4c9e8fb714274490ab27219a819789171e2111c820c5e3bb4c0f43ca",
+    "data/cities/pems/san_diego_2019_pems/model_dataset.parquet": "05ed79ebb7ac3a1b5956a4dec2ff0ef9bd7e8a3f13985b5b6a2f515c9e8bb898",
+    "data/cities/pems/san_diego_2019_pems/qc_pems.json": "873667155c22be669727cde2decae64b4ca35cbad2fd5281d21fb9ae824d2c29",
+    "data/runs/largest_gba/kits_state/a025_s1.npz": "0a9d80002d6ee50fcf46a5e22509b09781ee9a2f389c66cf4ccb5a236fc54908",
+    "data/runs/largest_gba/kits_state/a025_s2.npz": "fc78ae205409f59ada3ba83c2eac629345805fe8511bcb4450f4fe79de560023",
+    "data/runs/largest_gba/kits_state/a025_s3.npz": "98b65ee314439d7c5dd089927ba3e18c10056ea899f0ee0dc6848722e90f25d0",
+    "data/runs/largest_gba/kits_state/a05_s1.npz": "5a3225238a70ef0c22d6eeea59257fbe23750da18c6571990315fe90510972cb",
+    "data/runs/largest_gba/kits_state/a05_s2.npz": "cf787c6d22f01cf321d4905b0336b6ea5c6324b1449b65a3a593ad020afa7416",
+    "data/runs/largest_gba/kits_state/a05_s3.npz": "e0c2c428287b3512eb80a5a96270f62b2130994b7925d3e212e4326c6e9485b0",
+    "data/runs/largest_gba/kits_state/a075_s1.npz": "b05e17cd32430354ab86b7f4befc7325b1eb54c529475e875f431fdcc01a3d7b",
+    "data/runs/largest_gba/kits_state/a075_s2.npz": "27745c832980fa2aa46b716830435ad77961502bc4415af5a0929987cea1a1ac",
+    "data/runs/largest_gba/kits_state/a075_s3.npz": "0bb1b9863d13abe2b036c4e3a4f622c1909f2f0399d0f189e40c466ecaa7168d",
+    "data/runs/largest_gba/kits_state/a09_s1.npz": "657c6e11007524e0f7ec336f8a3360fb818d43079a50e867a86f5750bcc0d207",
+    "data/runs/largest_gba/kits_state/a09_s2.npz": "ec1b3d6068eb4b6c33ecd35bcc2bc590ffa422be3ed02aa303cd2f9ae89746bc",
+    "data/runs/largest_gba/kits_state/a09_s3.npz": "c4e5ca6b1cdd41cd0c9d2a064e0eaebe80579a9415ca67d5c73c6000807ca540",
+    "data/runs/largest_sd/kits_state/a025_s1.npz": "16778e4035903a2a834f2f9fc945086d06b5bb09520bf571133ebfb95a424d1c",
+    "data/runs/largest_sd/kits_state/a025_s2.npz": "449877aee18b6650a4fed8aa5f49ba987267ebe576b917019d34046a444fc50a",
+    "data/runs/largest_sd/kits_state/a025_s3.npz": "9e299b0943c248d7e6caa98d3ee7bad054304360caf21cb808edb4afea085daf",
+    "data/runs/largest_sd/kits_state/a05_s1.npz": "9ec187c8c5a6fad67cf8cfa7da3d55cccf670421dd111e7c435cafa210a9a2f4",
+    "data/runs/largest_sd/kits_state/a05_s2.npz": "5ac71042e5fb40804be32f9466ddd39c782bfa655842f42d46a1fd075a477ae2",
+    "data/runs/largest_sd/kits_state/a05_s3.npz": "c2338e8303ed839a59e2d0554f9cb2882e031694e794d1aa0a2188754a89f154",
+    "data/runs/largest_sd/kits_state/a075_s1.npz": "78c5ecb02124e6b9aff9a889c72a4c34e794c7042d34b74636951af300c8673f",
+    "data/runs/largest_sd/kits_state/a075_s2.npz": "2b2364b02fc3965e2e49f8cf10778272f0f2ac9ef7f0a5b06f34f509c4d3b3bf",
+    "data/runs/largest_sd/kits_state/a075_s3.npz": "5685c4cff435014f6a7a9b172050e12361923ca5f8890a81494af64d820eaeca",
+    "data/runs/largest_sd/kits_state/a09_s1.npz": "207e8a2541e1db84d6f69ffb5379b598be64224757090de38e83fbd89537a425",
+    "data/runs/largest_sd/kits_state/a09_s2.npz": "0186b87aa66664ce35255b886820b0efb2db259c0146bf4c2d9b745bd1e6ed61",
+    "data/runs/largest_sd/kits_state/a09_s3.npz": "b5d54574b9c00808b9d3665136198d750a60da84c3288e58b7a3c9a02b312dc9",
+    "data/splits/augsburg_2017_core/augsburg_2017_core_cv5_split_p1.json": "a25c511f5baa39752e57107809cd40d8e5cef15348e032a54d969f3f1f7531d2",
+    "data/splits/bordeaux_2016_core/bordeaux_2016_core_cv5_split_p1.json": "4ebd1900e2aa5ef918b88d224dc9105b28081406dc1c7ce94d5f70e40aa5a3ae",
+    "data/splits/bremen_2016_core/bremen_2016_core_cv5_split_p1.json": "7dedc91338a671aa25a7392c1e60692912d0dcc55cc0df55f18aed23b87e375d",
+    "data/splits/graz_2016_core/graz_2016_core_cv5_split_p1.json": "57943e44910dd9cca28a7cb4f72bea6b4782ff0ee001f33148c133bfad0bb819",
+    "data/splits/hamburg_2016_core/hamburg_2016_core_cv5_split_p1.json": "9c3da93103263af257d1fcb51bb509ecdd0ea0be363ec596b3503450067467ee",
+    "data/splits/london_2015_core/london_2015_core_cv5_split_p1.json": "7e460d084a7c8c35590eb8af9ffd101327073d87669e9b6f3c5e832f66c10998",
+    "data/splits/losangeles_2017_core/losangeles_2017_core_cv5_split_p1.json": "de2dfc4c989da3d96249c7f81da6ac94b0e57daa650568344281ea8ac1230ca8",
+    "data/splits/luzern_2015_core/luzern_2015_core_cv5_split_p1.json": "44e52d3eb17c3cb07d3d453c106563bb6bbdede7978728feb20c96360b02d41d",
+    "data/splits/madrid_2017_core/madrid_2017_core_cv5_split_p1.json": "ceaf23f3df013e24a0124bc5e80195455cd1faafe9750387bd6373bb2f730a96",
+    "data/splits/manchester_2017_core/manchester_2017_core_cv5_split_p1.json": "aa1680c067a3f62ddb0515f13916f6ed49fe1b99fd277e91e8139d30be8ed844",
+    "data/splits/marseille_2017_core/marseille_2017_core_cv5_split_p1.json": "989e47daa37469437d3035cbc4be2c91b05c6ae6b85b508d1dd893840b68bf2b",
+    "data/splits/melbourne_2018_core/melbourne_2018_core_cv5_split_p1.json": "5c290c7019567f19062e21103212f53581388ff5d9eddf166b2508adc6c1fb10",
+    "data/splits/paris_2016_core/paris_2016_core_cv5_split_p1.json": "fecc6dbbc0db1a61312c749506d258c05917238b730a7160c46bdbb7d6bebb43",
+    "data/splits/rotterdam_2017_core/rotterdam_2017_core_cv5_split_p1.json": "48e3f6d50058e142a0645e4425011872f8e21aa7733e0e479db4cfac025b502f",
+    "data/splits/santander_2016_core/santander_2016_core_cv5_split_p1.json": "9e3998804e893991b5c26bd22e01f8eee7ad2c844fa851e721e2c1c1110f587e",
+    "data/splits/speyer_2016_core/speyer_2016_core_cv5_split_p1.json": "e794024491e8a9f2c2a951efc1d9941f82b3ca1d5580b06aa9dcfe4efb72c924",
+    "data/splits/strasbourg_2017_core/strasbourg_2017_core_cv5_split_p1.json": "dbcc89f763c619ffa1065ad3eb7fcf0b18a9f327ffe50b6e36ea3c051f601789",
+    "data/splits/stuttgart_2016_core/stuttgart_2016_core_cv5_split_p1.json": "c202d56cada9801b709f6b8a93cbe64d59e9fe8e66e13c226acc8a3130eaf6de",
+    "data/splits/torino_2016_core/torino_2016_core_cv5_split_p1.json": "37b1071339364410199e3ed8f0ebab11c5adeff870b7083b062846a1b3190fb2",
+    "data/splits/zurich_2015_core/zurich_2015_core_cv5_split_p1.json": "7ade2e6ad84a5129b552812a5c1a9ae4e3392f05273863590004aaa0c3f30326"
+  }
+}

@@ -1,0 +1,611 @@
+{
+ "osm": {
+  "addis_ababa_20km": {
+   "lat": 9.032,
+   "lon": 38.7469,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "adelaide_20km": {
+   "lat": -34.9285,
+   "lon": 138.6007,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "ahmedabad_20km": {
+   "lat": 23.0225,
+   "lon": 72.5714,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "almaty_20km": {
+   "lat": 43.222,
+   "lon": 76.8512,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "amman_20km": {
+   "lat": 31.9454,
+   "lon": 35.9284,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "atlanta_20km": {
+   "lat": 33.749,
+   "lon": -84.388,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "augsburg_20km": {
+   "lat": 48.366703,
+   "lon": 10.897271,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "austin_20km": {
+   "lat": 30.2672,
+   "lon": -97.7431,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "barcelona_20km": {
+   "lat": 41.3851,
+   "lon": 2.1734,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "basel_20km": {
+   "lat": 47.550322,
+   "lon": 7.590402,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "bern_20km": {
+   "lat": 46.94826,
+   "lon": 7.43374,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "birmingham_20km": {
+   "lat": 52.477469,
+   "lon": -1.899676,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "bogota_20km": {
+   "lat": 4.711,
+   "lon": -74.0721,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "bologna_20km": {
+   "lat": 44.4949,
+   "lon": 11.3426,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "bordeaux_20km": {
+   "lat": 44.833911,
+   "lon": -0.616061,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "bremen_20km": {
+   "lat": 53.07114,
+   "lon": 8.818934,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "budapest_20km": {
+   "lat": 47.4979,
+   "lon": 19.0402,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "buenos_aires_20km": {
+   "lat": -34.6037,
+   "lon": -58.3816,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "busan_20km": {
+   "lat": 35.1796,
+   "lon": 129.0756,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "cagliari_20km": {
+   "lat": 39.23024,
+   "lon": 9.116793,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "cairo_20km": {
+   "lat": 30.0444,
+   "lon": 31.2357,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "calgary_20km": {
+   "lat": 51.0447,
+   "lon": -114.0719,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "cape_town_v1_20km": {
+   "lat": -33.9249,
+   "lon": 18.4241,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "casablanca_20km": {
+   "lat": 33.5731,
+   "lon": -7.5898,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "chennai_20km": {
+   "lat": 13.0827,
+   "lon": 80.2707,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "chiang_mai_20km": {
+   "lat": 18.7883,
+   "lon": 98.9853,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "chicago_20km": {
+   "lat": 41.8781,
+   "lon": -87.6298,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "constance_20km": {
+   "lat": 47.67728,
+   "lon": 9.173876,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "curitiba_20km": {
+   "lat": -25.4284,
+   "lon": -49.2733,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "darmstadt_20km": {
+   "lat": 49.870444,
+   "lon": 8.653064,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "delhi_20km": {
+   "lat": 28.6139,
+   "lon": 77.209,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "dhaka_20km": {
+   "lat": 23.8103,
+   "lon": 90.4125,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "dubai_20km": {
+   "lat": 25.2048,
+   "lon": 55.2708,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "essen_20km": {
+   "lat": 51.465296,
+   "lon": 7.001943,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "frankfurt_20km": {
+   "lat": 50.104244,
+   "lon": 8.665609,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "fresno_20km": {
+   "lat": 36.7378,
+   "lon": -119.7871,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "fukuoka_20km": {
+   "lat": 33.5904,
+   "lon": 130.4017,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "graz_20km": {
+   "lat": 47.072941,
+   "lon": 15.442233,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "guadalajara_20km": {
+   "lat": 20.6597,
+   "lon": -103.3496,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "hamburg_20km": {
+   "lat": 53.557872,
+   "lon": 9.986981,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "hanoi_20km": {
+   "lat": 21.0285,
+   "lon": 105.8542,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "innsbruck_20km": {
+   "lat": 47.268351,
+   "lon": 11.39224,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "istanbul_20km": {
+   "lat": 41.0082,
+   "lon": 28.9784,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "jakarta_20km": {
+   "lat": -6.2088,
+   "lon": 106.8456,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "kaohsiung_20km": {
+   "lat": 22.6273,
+   "lon": 120.3014,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "kassel_20km": {
+   "lat": 51.307303,
+   "lon": 9.486794,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "kinshasa_20km": {
+   "lat": -4.4419,
+   "lon": 15.2663,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "kuala_lumpur_20km": {
+   "lat": 3.139,
+   "lon": 101.6869,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "kyiv_20km": {
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "la_plata_20km": {
+   "lat": -34.9205,
+   "lon": -57.9536,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "lagos_20km": {
+   "lat": 6.5244,
+   "lon": 3.3792,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "lima_20km": {
+   "lat": -12.0464,
+   "lon": -77.0428,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "lisbon_20km": {
+   "lat": 38.7223,
+   "lon": -9.1393,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "london_v1_20km": {
+   "lat": 51.507436,
+   "lon": -0.090353,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "losangeles_20km": {
+   "lat": 34.036727,
+   "lon": -118.267391,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "luzern_20km": {
+   "lat": 47.053057,
+   "lon": 8.312398,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "manchester_20km": {
+   "lat": 53.482667,
+   "lon": -2.243918,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "manila_20km": {
+   "lat": 14.5995,
+   "lon": 120.9842,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "marseille_20km": {
+   "lat": 43.284803,
+   "lon": 5.396635,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "medellin_20km": {
+   "lat": 6.2442,
+   "lon": -75.5812,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "mexico_city_20km": {
+   "lat": 19.4326,
+   "lon": -99.1332,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "miami_20km": {
+   "lat": 25.7617,
+   "lon": -80.1918,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "montreal_20km": {
+   "lat": 45.5019,
+   "lon": -73.5674,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "mumbai_20km": {
+   "lat": 19.076,
+   "lon": 72.8777,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "munich_20km": {
+   "lat": 48.149467,
+   "lon": 11.561522,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "nagoya_20km": {
+   "lat": 35.1815,
+   "lon": 136.9066,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "nairobi_v1_20km": {
+   "lat": -1.2921,
+   "lon": 36.8219,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "new_york_20km": {
+   "lat": 40.7128,
+   "lon": -74.006,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "osaka_20km": {
+   "lat": 34.6937,
+   "lon": 135.5023,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "paris_20km": {
+   "lat": 48.861267,
+   "lon": 2.323456,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "phoenix_20km": {
+   "lat": 33.4484,
+   "lon": -112.074,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "portland_20km": {
+   "lat": 45.5152,
+   "lon": -122.6784,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "prague_20km": {
+   "lat": 50.0755,
+   "lon": 14.4378,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "riyadh_20km": {
+   "lat": 24.7136,
+   "lon": 46.6753,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "sacramento_20km": {
+   "lat": 38.5816,
+   "lon": -121.4944,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "san_diego_20km": {
+   "lat": 32.7643,
+   "lon": -117.10156,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "san_jose_20km": {
+   "lat": 37.3331,
+   "lon": -121.9603,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "santander_20km": {
+   "lat": 43.463736,
+   "lon": -3.826534,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "sao_paulo_20km": {
+   "lat": -23.5505,
+   "lon": -46.6333,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "sapporo_20km": {
+   "lat": 43.0618,
+   "lon": 141.3545,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "seoul_20km": {
+   "lat": 37.5665,
+   "lon": 126.978,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "shanghai_20km": {
+   "lat": 31.2304,
+   "lon": 121.4737,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "shenzhen_20km": {
+   "lat": 22.5431,
+   "lon": 114.0579,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "singapore_20km": {
+   "lat": 1.3521,
+   "lon": 103.8198,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "speyer_20km": {
+   "lat": 49.32815,
+   "lon": 8.4298,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "stuttgart_20km": {
+   "lat": 48.799817,
+   "lon": 9.163282,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "tampere_20km": {
+   "lat": 61.4978,
+   "lon": 23.761,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "tashkent_v1_20km": {
+   "lat": 41.2995,
+   "lon": 69.2401,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "tel_aviv_20km": {
+   "lat": 32.0853,
+   "lon": 34.7818,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "tokyo_20km": {
+   "lat": 35.6762,
+   "lon": 139.6503,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "torino_20km": {
+   "lat": 45.066975,
+   "lon": 7.67132,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "toronto_20km": {
+   "lat": 43.6532,
+   "lon": -79.3832,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "utrecht_20km": {
+   "lat": 52.089055,
+   "lon": 5.114443,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "vancouver_20km": {
+   "lat": 49.2827,
+   "lon": -123.1207,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "vienna_20km": {
+   "lat": 48.2082,
+   "lon": 16.3738,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "vilnius_20km": {
+   "lat": 54.68685,
+   "lon": 25.269467,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "warsaw_20km": {
+   "lat": 52.2297,
+   "lon": 21.0122,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "wellington_v1_20km": {
+   "lat": -41.2865,
+   "lon": 174.7762,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "wolfsburg_20km": {
+   "lat": 52.427529,
+   "lon": 10.781712,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  },
+  "zurich_20km": {
+   "lat": 47.376149,
+   "lon": 8.532375,
+   "extent_km": 20.0,
+   "buffer_km": 0.5
+  }
+ },
+ "detector_centred": [
+  "groningen_20km",
+  "madrid_20km",
+  "melbourne_20km",
+  "rotterdam_20km",
+  "strasbourg_20km"
+ ]
+}

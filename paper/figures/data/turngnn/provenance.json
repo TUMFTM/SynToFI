@@ -1,0 +1,56 @@
+{
+  "command": "python -m syntofi.eval.turngnn_figures render",
+  "generator_sha256": "732bdc755f3fa0a2f83bf0c5e1532729bb446f17cce354773af28db82487c8af",
+  "prediction": {
+    "city": "paris_20km",
+    "episode": 0,
+    "seed": 0,
+    "tile": 9,
+    "tile_box": [
+      2.26868,
+      48.86127,
+      2.32346,
+      48.89731
+    ],
+    "halo_km": 1.0,
+    "reveal_frac": 0.06740719592736705,
+    "reveal_frac_range": [
+      0.01,
+      0.2
+    ],
+    "n_revealed_city": 3046,
+    "n_scored_city": 45194,
+    "n_patch": 7794,
+    "n_revealed_patch": 463,
+    "n_loss": 3354,
+    "l1": 0.29743248224258423,
+    "checkpoint": "data/priors/syntofi_s42.pt",
+    "checkpoint_sha256": "f1aae5d40a93523aebbdc730479e8233c1e541aa6fbfef99937b4431c47886ec",
+    "device": "cuda"
+  },
+  "flow_scale": [
+    0.001,
+    1
+  ],
+  "normalization": "value / largest synthetic share in the shown patch (= flow / max flow)",
+  "selection": "city and episode of the synthetic-flow generation figure; fixed tile nearest the domain centre; one reveal draw",
+  "recipe_defaults": {
+    "weight_decay": 0.0005,
+    "schedule": "cosine"
+  },
+  "input_sha256": {
+    "data/priors/syntofi_s42.pt": "f1aae5d40a93523aebbdc730479e8233c1e541aa6fbfef99937b4431c47886ec",
+    "data/priors/syntofi_s42.json": "f0f38f7c5290e0062a5e6c58f2d5e3dbae871706a938e052f542f630d065d422",
+    "data/figures/turngnn/paris_20km_ep0_seed0.parquet": "a395473373f03e3cd28777d24c9e7b34bc69e08df15ae6b4f1af04e5ae9d45d4",
+    "data/figures/turngnn/paris_20km_ep0_seed0.json": "c85d4fcba174ca4a50bbd299d5a584138b27f06df0401d260307db8d409c6493",
+    "data/sim/bank/paris_20km_spt/bank_config.json": "ac868e32a4ae39a4bfc505aa44c6829aba673aa67111eabb351282908aab56d4",
+    "data/sim/bank/paris_20km_spt/episodes.parquet": "70d4805941731b428c4408c213ec0f110369b91eabaa4c76f19ca5816fe25849",
+    "data/sim/bank/paris_20km_spt/flows.parquet": "09f07671ade9dc23e275192827cadf1a77aec4860f69655bc5791f06b7eb656b",
+    "data/sim/bank/paris_20km_spt/pa.parquet": "540ba1c44861b4a450e26ba28aaa70b98a287425f47517801e483e0fe4d80a55",
+    "data/sim/bank/paris_20km_spt/zone_map.parquet": "445a9f8d9bcfe207a7000bf28deee03e958368398b092190e6f810c522da895f",
+    "data/cities/bank/paris_20km/graph_nodes.csv": "fdc45db691f0af330a32faaaeb5e1b410df2c0178026b2bdcdacfa05430091e6",
+    "data/cities/bank/paris_20km/graph_edges.csv": "2cf651831fd94c17f541ab2d5444197201c2c098d992fb7da286241d27666994",
+    "data/cities/bank/paris_20km/edge_geometry.parquet": "59ef0d40dfebfedce88f9f422d17176e978176dca7211120514257d4710a26fa",
+    "data/cities/bank/paris_20km/qc.json": "29664f0a6aea3736d9753e23bc28e44f5f5b23aa2b8d00d66dac1945050cbf23"
+  }
+}

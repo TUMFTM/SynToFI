@@ -1,0 +1,10 @@
+\begin{table}[tbp]\centering\small
+\caption{Exploratory label sensitivity of stored predictions.}
+\label{tab:label_sensitivity}
+\begin{tabular}{@{}lrr@{}}\toprule
+Subset & Cities with positive gain & Median flow-nMAE gain\\\midrule
+All retained labels & 17/20 & 0.037\\
+Exclude ambiguous-direction segments & 16/20 & 0.028\\
+Exclude legacy-lane cities & 11/12 & 0.039\\
+Both exclusions & 11/12 & 0.035\\
+\bottomrule\end{tabular}\end{table}

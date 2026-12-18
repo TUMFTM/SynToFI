@@ -1,0 +1,46 @@
+% Written by syntofi.eval.cities_table; do not edit.
+\begin{table}[!tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Evaluation cities. Detectors: labelled segments. Segments: nodes of the city's dual graph. Coverage: detectors per segment. Days: usable days (Section~\ref{sec:utd19}) and their chronological train\,/\,validation\,/\,test split.}
+\label{tab:cities}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+City & Detectors & Segments & Cov.\ (\%) & Days & Train & Val & Test & Slot (min) \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{\utd{} (20 cities)}} \\
+Augsburg & 165 & 8\,307 & 2.0 & 15 & 10 & 2 & 3 & 15 \\
+Bordeaux & 180 & 39\,839 & 0.45 & 7 & 5 & 1 & 1 & 15 \\
+Bremen & 117 & 14\,365 & 0.81 & 13 & 9 & 1 & 3 & 15 \\
+Graz & 59 & 3\,672 & 1.6 & 10 & 7 & 1 & 2 & 15 \\
+Hamburg & 99 & 4\,656 & 2.1 & 101 & 71 & 10 & 20 & 15 \\
+London & 1\,513 & 68\,936 & 2.2 & 21 & 15 & 2 & 4 & 15 \\
+Los Angeles & 778 & 11\,715 & 6.6 & 6 & 4 & 1 & 1 & 15 \\
+Lucerne & 56 & 1\,920 & 2.9 & 363 & 254 & 36 & 73 & 15 \\
+Madrid & 542 & 18\,346 & 3.0 & 20 & 14 & 2 & 4 & 15 \\
+Manchester & 66 & 7\,287 & 0.91 & 21 & 15 & 2 & 4 & 15 \\
+Marseille & 94 & 15\,776 & 0.60 & 30 & 21 & 3 & 6 & 15 \\
+Melbourne & 224 & 43\,294 & 0.52 & 13 & 9 & 1 & 3 & 15 \\
+Paris & 68 & 5\,547 & 1.2 & 336 & 235 & 34 & 67 & 60 \\
+Rotterdam & 61 & 20\,533 & 0.30 & 6 & 4 & 1 & 1 & 15 \\
+Santander & 148 & 5\,994 & 2.5 & 11 & 8 & 1 & 2 & 15 \\
+Speyer & 52 & 2\,576 & 2.0 & 13 & 9 & 1 & 3 & 15 \\
+Strasbourg & 91 & 9\,110 & 1.0 & 25 & 18 & 2 & 5 & 15 \\
+Stuttgart & 54 & 14\,201 & 0.38 & 8 & 5 & 1 & 2 & 15 \\
+Turin & 190 & 24\,001 & 0.79 & 21 & 15 & 2 & 4 & 15 \\
+Zurich & 419 & 11\,634 & 3.6 & 7 & 5 & 1 & 1 & 15 \\
+\addlinespace
+Total & 4\,976 & 331\,709 & 1.5 &  &  &  &  &  \\
+Median & 108 & 11\,674 & 1.4 & 14 & 9.5 & 1.5 & 3 & 15 \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Munich (Mobilithek)}} \\
+Munich & 295 & 2\,551 & 11.6 & 579 & 405 & 58 & 116 & 15 \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{LargeST, KITS protocol\textsuperscript{a}}} \\
+San Diego (D11) & 541 & 223\,826 & 0.24 & 30 & 21.5 & 2.4 & 6.1 & 5 \\
+Bay Area (D4, part) & 399 & 139\,839 & 0.29 & 30 & 21.5 & 2.4 & 6.1 & 5 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\raggedright\textsuperscript{a}\,Chronological split by time step, not by day; train\,/\,val\,/\,test give their lengths in days. Detectors: labelled OSM segments onto which the district's LargeST stations aggregate (716 stations in San Diego, 719 stations in the Bay Area).
+\end{table}

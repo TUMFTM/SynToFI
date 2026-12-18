@@ -1,0 +1,6 @@
+[submodule "third_party/KITS"]
+	path = third_party/KITS
+	url = https://github.com/Sam1224/KITS.git
+[submodule "third_party/IGNNK"]
+	path = third_party/IGNNK
+	url = https://github.com/Kaimaoge/IGNNK.git

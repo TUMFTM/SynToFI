@@ -1,0 +1,221 @@
+{
+ "rule": {
+  "min_sensors": 50,
+  "min_usable_days": 6
+ },
+ "utd19": [
+  "augsburg_2017_core",
+  "bern_2016_core",
+  "bordeaux_2016_core",
+  "bremen_2016_core",
+  "graz_2016_core",
+  "hamburg_2016_core",
+  "london_2015_core",
+  "losangeles_2017_core",
+  "luzern_2015_core",
+  "madrid_2017_core",
+  "manchester_2017_core",
+  "marseille_2017_core",
+  "melbourne_2018_core",
+  "paris_2016_core",
+  "rotterdam_2017_core",
+  "santander_2016_core",
+  "speyer_2016_core",
+  "strasbourg_2017_core",
+  "stuttgart_2016_core",
+  "taipeh_2017_core",
+  "torino_2016_core",
+  "zurich_2015_core"
+ ],
+ "other_corpora": {
+  "largest_sd": "LargeST District 11, KITS benchmark protocol",
+  "largest_gba": "LargeST District 4, KITS benchmark protocol"
+ },
+ "census": [
+  {
+   "city": "augsburg_2017_core",
+   "sensors": 165,
+   "usable_days": 15
+  },
+  {
+   "city": "basel_2016_core",
+   "sensors": 26,
+   "usable_days": 7
+  },
+  {
+   "city": "bern_2016_core",
+   "sensors": 97,
+   "usable_days": 6
+  },
+  {
+   "city": "birmingham_2017_core",
+   "sensors": 34,
+   "usable_days": 12
+  },
+  {
+   "city": "bolton_2017_core",
+   "sensors": 20,
+   "usable_days": 4
+  },
+  {
+   "city": "bordeaux_2016_core",
+   "sensors": 180,
+   "usable_days": 7
+  },
+  {
+   "city": "bremen_2016_core",
+   "sensors": 117,
+   "usable_days": 13
+  },
+  {
+   "city": "cagliari_2016_core",
+   "sensors": 32,
+   "usable_days": 50
+  },
+  {
+   "city": "constance_2017_core",
+   "sensors": 43,
+   "usable_days": 7
+  },
+  {
+   "city": "darmstadt_2016_core",
+   "sensors": 45,
+   "usable_days": 28
+  },
+  {
+   "city": "essen_2017_core",
+   "sensors": 3,
+   "usable_days": 35
+  },
+  {
+   "city": "frankfurt_2016_core",
+   "sensors": 15,
+   "usable_days": 1
+  },
+  {
+   "city": "graz_2016_core",
+   "sensors": 59,
+   "usable_days": 10
+  },
+  {
+   "city": "groningen_2017_core",
+   "sensors": 21,
+   "usable_days": 2
+  },
+  {
+   "city": "hamburg_2016_core",
+   "sensors": 99,
+   "usable_days": 101
+  },
+  {
+   "city": "innsbruck_2017_core",
+   "sensors": 10,
+   "usable_days": 28
+  },
+  {
+   "city": "kassel_2016_core",
+   "sensors": 117,
+   "usable_days": 4
+  },
+  {
+   "city": "london_2015_core",
+   "sensors": 1513,
+   "usable_days": 21
+  },
+  {
+   "city": "losangeles_2017_core",
+   "sensors": 778,
+   "usable_days": 6
+  },
+  {
+   "city": "luzern_2015_core",
+   "sensors": 56,
+   "usable_days": 363
+  },
+  {
+   "city": "madrid_2017_core",
+   "sensors": 542,
+   "usable_days": 20
+  },
+  {
+   "city": "manchester_2017_core",
+   "sensors": 66,
+   "usable_days": 21
+  },
+  {
+   "city": "marseille_2017_core",
+   "sensors": 94,
+   "usable_days": 30
+  },
+  {
+   "city": "melbourne_2018_core",
+   "sensors": 224,
+   "usable_days": 13
+  },
+  {
+   "city": "paris_2016_core",
+   "sensors": 68,
+   "usable_days": 336
+  },
+  {
+   "city": "rotterdam_2017_core",
+   "sensors": 61,
+   "usable_days": 6
+  },
+  {
+   "city": "santander_2016_core",
+   "sensors": 148,
+   "usable_days": 11
+  },
+  {
+   "city": "speyer_2016_core",
+   "sensors": 52,
+   "usable_days": 13
+  },
+  {
+   "city": "strasbourg_2017_core",
+   "sensors": 91,
+   "usable_days": 25
+  },
+  {
+   "city": "stuttgart_2016_core",
+   "sensors": 54,
+   "usable_days": 8
+  },
+  {
+   "city": "taipeh_2017_core",
+   "sensors": 180,
+   "usable_days": 14
+  },
+  {
+   "city": "torino_2016_core",
+   "sensors": 190,
+   "usable_days": 21
+  },
+  {
+   "city": "toronto_2016_core",
+   "sensors": 25,
+   "usable_days": 59
+  },
+  {
+   "city": "utrecht_2017_core",
+   "sensors": 126,
+   "usable_days": 4
+  },
+  {
+   "city": "vilnius_2015_core",
+   "sensors": 141,
+   "usable_days": 1
+  },
+  {
+   "city": "wolfsburg_2016_core",
+   "sensors": 41,
+   "usable_days": 14
+  },
+  {
+   "city": "zurich_2015_core",
+   "sensors": 419,
+   "usable_days": 7
+  }
+ ]
+}
